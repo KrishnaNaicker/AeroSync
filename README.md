@@ -66,4 +66,4 @@ A comprehensive intelligent system for flight scheduling, cargo optimization, an
 
 ### 1. Clone/Download the Project
 ```bash
-cd AIRLINE-AI-SCHEDULER
+git clone https://github.com/KrishnaNaicker/AeroSync.git
